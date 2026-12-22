@@ -60,3 +60,20 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# Personal Xcode settings and build output
+*.xcuserstate
+*.xcuserdatad/
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+build/
+
+# Signing files
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.cer
+
+# macOS
+.DS_Store
